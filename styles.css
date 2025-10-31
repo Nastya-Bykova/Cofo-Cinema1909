@@ -1,0 +1,433 @@
+@font-face {
+    font-family: 'CoFo Cinema1909';
+    src: url('fonts/CoFoCinema1909-Regular.eot');
+    src: url('fonts/CoFoCinema1909-Regular.eot?#iefix') format('embedded-opentype'),
+        url('fonts/CoFoCinema1909-Regular.woff2') format('woff2'),
+        url('fonts/CoFoCinema1909-Regular.woff') format('woff'),
+        url('fonts/CoFoCinema1909-Regular.ttf') format('truetype'),
+        url('fonts/CoFoCinema1909-Regular.svg#CoFoCinema1909-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Chivo Mono';
+    src: url('fonts/ChivoMono-Regular.eot');
+    src: url('fonts/ChivoMono-Regular.eot?#iefix') format('embedded-opentype'),
+        url('fonts/ChivoMono-Regular.woff2') format('woff2'),
+        url('fonts/ChivoMono-Regular.woff') format('woff'),
+        url('fonts/ChivoMono-Regular.ttf') format('truetype'),
+        url('fonts/ChivoMono-Regular.svg#ChivoMono-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff;
+    color: #000;
+    font-family: "CoFo Cinema1909", serif;
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.header .image {
+    background-image: url(image/fon.png);
+    height: 850px;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.header .image h1{
+    color: #000;
+    font-size:  188.72px;
+    font-weight:lighter;
+}
+
+.gallery {
+    display: flex;
+    gap: 21px;
+    margin-top: 210px;
+}
+
+.contents h2{
+font-size: 329.31px;
+font-weight:lighter;
+}
+
+.contents .lists {
+    display: flex;
+    gap: 100px;
+    flex-wrap: wrap;
+}
+
+.contents .lists .item {
+    width: calc(100% / 2 - 100px);
+    display: flex;
+}
+
+.contents .lists .item .number {
+    width: 90px;
+    height: 90px;
+    background-color: #8F99B4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 100px;
+    border-radius: 100px;
+    margin-right: 21px;
+}
+.points {
+   width: calc(100% - 21px - 90px); 
+}
+ 
+.points h3 {
+    font-size: 64px;
+    font-weight:lighter;
+    
+}
+
+h4 {
+    font-size: 96px;
+    font-weight: lighter;
+    margin-top: 305px;
+    text-align: center;
+    margin-bottom: 110px;
+    display: block; 
+    width: 100%; 
+}
+.pp1{
+    font-family: 'Chivo Mono', monospace;
+    margin-top: 45px;
+}
+
+
+.points p {
+    font-size: 36px;
+    color: #8F99B4;
+}
+
+h4 {
+    font-size: 96px;
+    font-weight:lighter;
+    margin-top: 305px;
+    text-align: center;
+    margin-bottom: 110px;
+}
+.p2 {
+    margin-top: 80px;
+}
+.p3 {
+    margin-left: 83px;
+}
+
+.p4 {
+    margin-left: 171px;
+}
+.block {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.block .item { 
+    width:  calc(100% / 2);
+}
+
+.item2 {
+    margin-top: 60px;
+}
+
+.item3 {
+    margin-top: 93px;
+}
+
+
+
+img {
+    width: 100%;
+}
+
+.block .item p {
+    font-size: 40px;
+    margin-top: 60px;
+    margin-bottom: 110px;
+}
+
+.block .item .p3 {
+    font-size: 40px;
+    margin-top: 84px;
+    margin-bottom: 110px;
+}
+
+.block .item .item3 {
+    margin-top: 67px;
+}
+
+h5 {
+    color: #8F99B4;
+    font-size: 128px;
+    font-weight:lighter;
+    margin-left: 250px;
+    margin-bottom: 101px;
+    margin-top: 101px;
+}
+
+.item h6 {
+    color: #8F99B4;
+    font-size: 128px;
+    font-weight:lighter;
+    margin-left: 350px;
+    margin-bottom: 10px;
+    margin-top: 1px;
+}
+.block .item .p4 {
+    font-size: 40px;
+    margin-top: 10px;
+    /* margin-bottom: 110px; */
+}
+
+.button {
+    width: 637px;
+    height: 111px;
+    border-radius: 30px;
+    font-size: 64px;
+    background-color: #8F99B4;
+    color: #fff;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} 
+
+
+.button:hover{
+ background-color: #D3E4EB;
+}
+
+.q1 {
+    background-image: url(image/ruler.svg);
+     width: 1466.5px;
+    height: 147.34px;
+     margin-top: 255px;
+}
+.p5 {
+    margin-top: 115px;
+    margin-bottom: 150px;
+    font-size: 96px;
+    font-weight:lighter;
+    text-align: center;
+
+}
+.q2 {
+    background-image: url(image/measure.svg);
+    width: 1472px;
+    height: 725px;
+
+}
+.q3 {
+    background-image: url(image/ruler.svg);
+    width: 1466px;
+    height: 147px;
+    margin-top: 75px;
+}
+
+.p6 {
+    margin-top: 145px;
+     margin-bottom: 110px;
+    font-size: 96px;
+    font-weight:lighter;
+    text-align: center;
+
+}
+
+.q4 {
+    background-image: url(image/fon3.svg);
+    width: 1385px;
+    height: 1505px;
+}
+
+.p7 {
+    margin-top: 170px;
+     margin-bottom: 130px;
+    font-size: 96px;
+    font-weight:lighter;
+    text-align: center;
+
+}
+
+.q5 {
+    background-image: url(image/tags.svg);
+    width: 1510px;
+    height: 1240px;
+}
+
+.q6 {
+    background-image: url(image/bag.svg);
+    width: 1440px;
+    height: 910px;
+    margin-top: 85px;
+    margin-bottom: 100px;
+    margin-left: 37px;
+}
+
+.gligy {
+    margin: 0 auto;
+}
+
+.gligy table {
+    border-collapse: collapse;
+}
+
+.gligy table td {
+    border: 2px solid #000000;
+    padding: 26px;
+    width: 300px;
+    height: 300px;
+}
+
+.gligy table td.small {
+    width: 90px;
+    font-size: 48px
+}
+
+.gligy table td.small-first {
+    font-size: 74px
+}
+
+.gligy table td.table-rotate {
+    writing-mode: sideways-lr;
+    white-space: nowrap;
+    text-align: center;
+}
+
+.gligy table td.table-symbol {
+    text-align: center;
+    font-size: 250px;
+}
+
+.gligy table td.table-word {
+    text-align: center;
+    font-size: 100px;
+}
+
+.gligy table td.table-p {
+    text-align: left;
+    font-size: 28px;
+}
+
+.gligy table td.table-string {
+    text-align: left;
+    font-size: 40px;
+}
+
+.gligy table td.table-dark {
+    background-color: #8F99B4;
+    color: #fff;
+}
+
+.q8 {
+    background-image: url(image/logo3.svg);
+    width: 404px;
+    height: 160px;
+}
+
+.footer .item {
+   color: #fff;
+}
+
+.footer1 {
+    background-image: url(image/fon2.svg);
+    width: 1517px;
+    height: 640px;
+     background-position: center;
+    background-repeat: no-repeat;
+}
+
+.columns {
+    display: flex;
+    gap: 106px;
+}
+
+.leftcolumn {
+    display: flex;
+    flex-direction: column;
+    gap: 160px;
+    margin-top: 157px;
+    margin-left: 38px;
+}
+
+.rightcolumn {
+    display: flex;
+    flex-direction: column;
+    gap: 160px;
+    margin-top: 157px;
+}
+
+.logo {
+    height: 58px;
+    width: 416px;
+    margin-left: 34px;
+}
+
+.p9 {
+    font-size: 32px;
+    font-weight:lighter;
+    color: #fff;
+    margin-left: 34px;
+}
+
+.blok1 {
+    font-size: 48px;
+    font-weight:lighter;
+    color: #fff;
+}
+
+.blok2 {
+    font-size: 36px;
+    font-weight:lighter;
+    color: #fff;
+}
+
+.blok3 {
+    font-size: 36px;
+    font-weight:lighter;
+    color: #fff;
+}
+
+.blok4 {
+    width: 342px;
+    height: 61px;
+    border-radius: 16px;
+    font-size: 36px;
+    background-color:#fff;
+    color: black;
+    text-decoration: none;
+    font-size: 36px;
+    margin-top: 102px;
+    padding-left: 47px;
+    padding-top: 12px;
+
+}
+
+a {
+   color: black;
+   text-decoration: none; 
+}
+
+.blok4:hover{
+ background-color: #D3E4EB;
+}
+
